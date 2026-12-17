@@ -1,3 +1,4 @@
+"""Cold-email subject formula + filled example, under 40 words total."""
 import os
 from pathlib import Path
 
